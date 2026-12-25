@@ -153,3 +153,6 @@ document.getElementById("hi").addEventListener("click",function()
     //alert("welcome bro")
     document.getElementById("welcome").textContent="Welcome to learn javascript"
 });
+
+
+  
