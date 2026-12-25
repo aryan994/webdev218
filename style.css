@@ -511,3 +511,4 @@ button, input[type="submit"], input[type="reset"] { cursor:pointer; border-radiu
 #header { display: block; text-align: left; }
 #header > img { display: block; }
 #header nav { justify-content: flex-start; }
+#header nav a:first-child { padding-left: 0; }
