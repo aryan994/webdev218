@@ -505,3 +505,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 button, input[type="submit"], input[type="reset"] { cursor:pointer; border-radius:5px; padding:10px 16px; }
 #cart-details { overflow-x:auto; }
 @media screen and (max-width:750px) { #header { justify-content:center; text-align:center; } #header nav { justify-content:center; } #hero-home { min-height:350px; height:auto; padding:40px 20px; } #hero-home h1, #hero-home p { width:auto; max-width:100%; } #registration-form, #contact-form { box-sizing:border-box; width:calc(100% - 30px); } }
+
+
+/* Keep the logo above the right-aligned navigation */
+#header { display: block; text-align: left; }
+#header > img { display: block; }
+#header nav { justify-content: flex-end; }
