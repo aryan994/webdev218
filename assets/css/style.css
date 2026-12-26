@@ -512,3 +512,18 @@ button, input[type="submit"], input[type="reset"] { cursor:pointer; border-radiu
 #header > img { display: block; }
 #header nav { justify-content: flex-start; }
 #header nav a:first-child { padding-left: 0; }
+
+/* Small shared finishing touches */
+#specialities img, #story img, #menu-items img { border-radius: 8px; }
+#order-summary { max-width: 420px; margin: 24px auto; padding: 20px; border-radius: 10px; background: #fffaf2; }
+#bussiness-hour article { padding: 18px; border-radius: 8px; background: #fffaf2; }
+#menu-items article { box-sizing: border-box; transition: transform 0.2s ease; }
+
+@media screen and (max-width: 750px) {
+    #header nav { gap: 0; }
+    #menu-hero { padding: 40px 20px; }
+    #menu-items article { width: 100%; max-width: 320px; }
+    #registration-form, #contact-form { box-sizing: border-box; width: calc(100% - 30px); }
+    #cart-details { box-sizing: border-box; width: calc(100% - 24px); padding: 12px; }
+    #story img { max-width: 100%; height: auto; }
+}
